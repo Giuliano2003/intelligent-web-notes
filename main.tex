@@ -10,8 +10,14 @@
 \usepackage{listings}
 \usepackage{forest}
 \usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
 \usepackage{pgfplots}
-\usepackage{tabularx}
+\usepackage{tabularx} 
+\usepackage{mathdots}
+\usepackage{forest}
+
+\definecolor{borderlight}{HTML}{B0BEC5}
+\definecolor{bglight}{HTML}{F5F7FA}
 \definecolor{tableborder}{rgb}{0.85,0.85,0.85}
 
 \lstdefinelanguage{json}{
@@ -123,9 +129,9 @@
 
 \tableofcontents
 \newpage
-\input{_chapters/rdf}
-\input{_chapters/markov}
-\input{_chapters/recommender}
+\input{_chapters/rdf.tex}
+\input{_chapters/recommender.tex}
+\input{_chapters/markov.tex}
 \input{_chapters/mab.tex}
 \input{_chapters/description_logic.tex}
 \end{document}

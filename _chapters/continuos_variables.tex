@@ -1,31 +1,88 @@
 
 \chapter{Variabili Aleatorie Continue}
 \section{Variabili Aleatorie Continue}
+
 \begin{definition}{Variabile aleatoria continua}
-Una variabile aleatoria reale $X$ continua è una funzione del tipo:
+
+Consideriamo una terna di probabilità
 \[
-X:\Omega\rightarrow S\subseteq\mathbb{R}
+(\Omega,\mathcal F,\mathbb P),
 \]
-Dove $S$ a differenza delle variabili aleatorie discrete è non numerabile, ad esempio $S$ = [0,1], cioè non riesco a numerare tutti i numeri che ci sono in quell'intervallo perchè sono infiniti.
-In generale nelle variabili aleatorie discrete, $S$ può essere infinito ma numerabile (tipo $N$) oppure finito.
+dove:
+\begin{itemize}
+    \item $\Omega$ è lo spazio campionario, ovvero
+    l'insieme di tutti i possibili esiti dell'esperimento
+    aleatorio;
+    
+    \item $\mathcal F$ è la $\sigma$-algebra degli eventi
+    definiti su $\Omega$;
+    
+    \item $\mathbb P:\mathcal F\to[0,1]$ è la misura
+    di probabilità che associa una probabilità
+    a ciascun evento.
+\end{itemize}
 
-
-Una variabile aleatoria continua è caratterizata da una PDF, questo perchè non possiamo usare la pmf classica dato che l'insieme che stiamo considerando non è numerabile, quindi non si potrebbe pensare di fare una pmf:
+Una variabile aleatoria reale $X$ è una funzione
+misurabile del tipo:
 \[
-f_X:\mathbb{R}\longrightarrow[0,+\infty)
+X:\Omega\longrightarrow S\subseteq\mathbb R.
+\]
+
+Nel caso delle variabili aleatorie discrete, l'insieme
+dei possibili valori assunti dalla variabile aleatoria
+è finito oppure infinito numerabile
+(ad esempio, $\mathbb N$).
+
+Nel caso delle variabili aleatorie assolutamente continue,
+invece, la variabile aleatoria assume valori in un insieme
+non numerabile, ad esempio $S=[0,1]$.
+
+Una variabile aleatoria $X$ si dice
+\textbf{continua} se esiste una funzione
+non negativa:
+\[
+f_X:\mathbb R\longrightarrow[0,+\infty)
 \]
 tale che, per ogni insieme boreliano
-$A\subseteq\mathbb{R}$,
+$A\subseteq\mathbb R$,
 \[
 \boxed{
-P(X\in A)=\int_A f_X(x)\,dx.
-}
+\mathbb P(X\in A)
+=
+\mathbb P\bigl(\{\omega\in\Omega:X(\omega)\in A\}\bigr)
+=
+\int_A f_X(x)\,dx.
+}\footnote{Semplicemente per calcolare la probabilità, si usa un integrale}
 \]
 
 La funzione $f_X$ prende il nome di
 \textbf{funzione di densità di probabilità},
-o \textbf{Probability Density Function (PDF)}.
+o \textbf{Probability Density Function (PDF)},
+e soddisfa le seguenti proprietà:
+\[
+f_X(x)\geq 0,
+\qquad \forall x\in\mathbb R,
+\]
+\[
+\int_{\mathbb R}f_X(x)\,dx=1.
+\]
+
+A differenza delle variabili aleatorie discrete,
+non possiamo utilizzare una PMF per descrivere
+la distribuzione di probabilità, poiché la probabilità
+che la variabile aleatoria assuma un qualsiasi
+singolo valore è nulla:
+\[
+\mathbb P(X=x)=0,
+\qquad \forall x\in\mathbb R.
+\]
+
+Utilizziamo quindi la PDF per calcolare la probabilità
+che la variabile aleatoria assuma valori appartenenti
+a un determinato insieme, mediante integrazione.
+
 \end{definition}
+
 
 \begin{observation}{Nota sul dominio di $f_X$}
     Quello che devi notare è che la PDF, ha dominio tutto $R$, quelli li puoi vedere come i valori che assume la variabile aleatoria, e a cui vogliamo dare una densità.

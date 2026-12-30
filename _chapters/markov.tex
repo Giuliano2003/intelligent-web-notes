@@ -218,6 +218,8 @@ tale che l'insieme immagine $S$ (detto \textbf{supporto} o spazio dei valori ass
 \[
 S = \{s_1, s_2, s_3, \dots\}
 \]
+Una variabile aleatoria può rappresentare l'altezza o il peso di una persona.
+Se selezioniamo casualmente una persona, il valore di \(X\) dipenderà dalla persona estratta.
 \end{definition}
 
 Nel contesto dei sistemi dinamici e delle catene di Markov, $X$ rappresenta tipicamente lo \emph{stato} del sistema rilevato in un determinato istante temporale.
@@ -238,10 +240,13 @@ Questa è definita cosi:
 p_X(x) = \mathcal{P}(X = x) \quad \text{per ogni } x \in S
 \]
 
-\begin{observation}
+\begin{observation}{}
 La probabilità indica:
-Guarda io sto facendo l'esperimento, una volta fatto, faccio assumere alla variabile aleatoria, quel valore di $S$ che è mappato all'esperimento.
+Guarda io sto facendo l'esperimento, una volta fatto,prendo l'esito dell'esperimento \(\omega\in\Omega\), e faccio assumere alla variabile aleatoria, quel valore di $S$ che è mappato dalla variabile $X(\omega)$.
 La probabilità vuole sapere proprio questo, se io ho $P(X = 5)$, indica, qual è la probabilità, che facendo l'esperimento, e mappando il suo valore alla variabile aleatoria, questo è 5?
+
+
+La pmf serve proprio a fare questo, per tutti i valori dell'alfabeto ($S$) di $X$
 \end{observation}
 
 La PMF rispetta due proprietà fondamentali degli assiomi di Kolmogorov:
